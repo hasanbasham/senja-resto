@@ -1,8 +1,15 @@
+"use client";
+
 import Link from "next/link";
 import { UtensilsCrossed, Twitter, Instagram, Facebook } from "lucide-react";
+import { useEffect, useState } from "react";
 
 export default function Footer() {
-  const year = new Date().getFullYear();
+  const [year, setYear] = useState(new Date().getFullYear());
+
+  useEffect(() => {
+    setYear(new Date().getFullYear());
+  }, []);
 
   return (
     <footer className="bg-secondary text-secondary-foreground">
