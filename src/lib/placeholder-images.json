@@ -1,3 +1,82 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-food",
+      "description": "A beautifully plated dish, perfect for a hero section.",
+      "imageUrl": "https://images.unsplash.com/photo-1616671285410-2a676a9a433d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxnb3VybWV0JTIwZm9vZHxlbnwwfHx8fDE3NjgyMjMwNDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gourmet food"
+    },
+    {
+      "id": "about-restaurant",
+      "description": "The interior of a modern, minimalist restaurant.",
+      "imageUrl": "https://images.unsplash.com/photo-1560130934-590b85fc08e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxyZXN0YXVyYW50JTIwaW50ZXJpb3J8ZW58MHx8fHwxNzY4MjQ4NjQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "restaurant interior"
+    },
+    {
+      "id": "crispy-calamari",
+      "description": "A plate of crispy fried calamari.",
+      "imageUrl": "https://images.unsplash.com/photo-1761314036709-f6f68a3d7cf1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZnJpZWQlMjBjYWxhbWFyaXxlbnwwfHx8fDE3NjgyODI0NzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fried calamari"
+    },
+    {
+      "id": "garlic-bread",
+      "description": "Cheesy garlic bread.",
+      "imageUrl": "https://images.unsplash.com/photo-1598785244280-7a428600d053?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxnYXJsaWMlMjBicmVhZHxlbnwwfHx8fDE3NjgyMjg2NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "garlic bread"
+    },
+    {
+      "id": "spring-rolls",
+      "description": "Crispy vegetable spring rolls.",
+      "imageUrl": "https://images.unsplash.com/photo-1695712641569-05eee7b37b6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzcHJpbmclMjByb2xsc3xlbnwwfHx8fDE3NjgxODIyODN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spring rolls"
+    },
+    {
+      "id": "grilled-salmon",
+      "description": "A fillet of grilled salmon with vegetables.",
+      "imageUrl": "https://images.unsplash.com/photo-1580476262798-bddd9f4b7369?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxncmlsbGVkJTIwc2FsbW9ufGVufDB8fHx8MTc2ODI3NDkwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "grilled salmon"
+    },
+    {
+      "id": "beef-burger",
+      "description": "A juicy beef burger with fries.",
+      "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiZWVmJTIwYnVyZ2VyfGVufDB8fHx8MTc2ODI4MjQ3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "beef burger"
+    },
+    {
+      "id": "aglio-e-olio",
+      "description": "Aglio e Olio pasta with shrimp.",
+      "imageUrl": "https://images.unsplash.com/photo-1647782180701-173a5d9d5fa2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwYXN0YSUyMHNocmltcHxlbnwwfHx8fDE3NjgyODI0NzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pasta shrimp"
+    },
+    {
+      "id": "nasi-goreng",
+      "description": "Indonesian fried rice, Nasi Goreng.",
+      "imageUrl": "https://images.unsplash.com/photo-1612927601601-6638404737ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmcmllZCUyMHJpY2V8ZW58MHx8fHwxNzY4MjI4NjczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fried rice"
+    },
+    {
+      "id": "lava-cake",
+      "description": "Chocolate lava cake with ice cream.",
+      "imageUrl": "https://images.unsplash.com/photo-1652561781059-58d5d9ffcb4d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsYXZhJTIwY2FrZXxlbnwwfHx8fDE3NjgyMDE5NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lava cake"
+    },
+    {
+      "id": "panna-cotta",
+      "description": "Panna cotta dessert with berry sauce.",
+      "imageUrl": "https://images.unsplash.com/photo-1613505411792-208b15f862b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwYW5uYSUyMGNvdHRhfGVufDB8fHx8MTc2ODI4MjQ3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "panna cotta"
+    },
+    {
+      "id": "sunset-mocktail",
+      "description": "A colorful sunset-themed mocktail.",
+      "imageUrl": "https://images.unsplash.com/photo-1616651182136-547878a855e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb2xvcmZ1bCUyMGRyaW5rfGVufDB8fHx8MTc2ODI4MjQ3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "colorful drink"
+    },
+    {
+      "id": "lychee-tea",
+      "description": "A glass of iced lychee tea.",
+      "imageUrl": "https://images.unsplash.com/photo-1499961024600-ad094db305cc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxpY2VkJTIwdGVhfGVufDB8fHx8MTc2ODI3NTQ2NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "iced tea"
+    }
+  ]
 }
